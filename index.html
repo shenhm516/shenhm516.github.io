@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Hongming Shen</title>
+    <meta name="author" content="Hongming Shen">
+    <meta name="description" content="Hongming Shen — Research Fellow at the Centre for Advanced Robotics Technology Innovation (CARTIN), Nanyang Technological University, working on embodied robotics, multi-sensor fusion, and collaborative localization and mapping.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Hongming Shen">
+    <meta property="og:description" content="Research Fellow at CARTIN, Nanyang Technological University, working on embodied robotics, multi-sensor fusion, and collaborative localization and mapping.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shenhm516.github.io/">
+    <meta property="og:image" content="https://shenhm516.github.io/images/HongmingShen.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Hongming Shen">
+    <meta name="twitter:description" content="Research Fellow at CARTIN, Nanyang Technological University, working on embodied robotics, multi-sensor fusion, and collaborative localization and mapping.">
+    <meta name="twitter:image" content="https://shenhm516.github.io/images/HongmingShen.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Hongming Shen</h1>
+          <p>
+            I'm a research fellow at the <a href="https://www.ntu.edu.sg/cartin">Centre for Advanced Robotics Technology Innovation</a> (CARTIN) at Nanyang Technological University in Singapore, where I work with <a href="https://dr.ntu.edu.sg/entities/person/Xie-Lihua/">Prof. Lihua Xie</a> and <a href="https://www.ntu.edu.sg/research/faculty-directory/detail/Wang-Dan-Wei">Prof. Danwei Wang</a> on embodied navigation for mobile robots.
+            I received my Ph.D. in Control Science and Engineering from Tianjin University in 2023 under the supervision of <a href="https://baike.baidu.com/item/%E5%AE%97%E7%BE%A4/7417339">Prof. Qun Zong</a>.
+            Before that, I worked on the flight control and navigation system of the <a href="https://en.wikipedia.org/wiki/CASC_Rainbow#CH-4">CH-4 fixed-wing UAV</a> at the China Academy of Aerospace Aerodynamics,
+            and served as a flight instructor at Khamis Mushait Air Base in Saudi Arabia.
+          </p>
+          <p class="bio-links">
+            <!-- To add your CV: copy the PDF to data/HongmingShen-CV.pdf and uncomment the next line. -->
+            <!-- <a href="data/HongmingShen-CV.pdf">CV</a> &nbsp;/&nbsp; -->
+            <a href="https://scholar.google.com/citations?user=_42KY6gAAAAJ&amp;hl=en">Google Scholar</a> &nbsp;/&nbsp;
+            <a href="https://github.com/shenhm516">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/HongmingShen.jpg"><img src="images/HongmingShen.jpg" alt="Hongming Shen" width="700" height="700"></a>
+        </div>
+        <!-- Email, shown under the portrait. -->
+        <p class="bio-email"><a href="mailto:hongming.shen@ntu.edu.sg">hongming.shen@ntu.edu.sg</a></p>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in robotics, state estimation, and robot learning. Much of my research is about making robots reliably autonomous in large, GPS-denied, real-world environments.
+        </p>
+        <!-- Each area ends with tags that jump to its papers; a tag points at the id of a paper card. -->
+        <ul class="section-list">
+          <li>
+            <strong>Embodied Robotics</strong>: combining deep learning, foundation models, and robotics to improve the autonomy and generalization of robots in open environments, with applications such as autonomous port trucks and fully autonomous drones.
+            <div class="area-papers">
+              <a class="tag" href="#stereo-planner">Stereo-Planner</a>
+              <a class="tag" href="#unilgl">UniLGL</a>
+              <a class="tag" href="#ir-mfgl">IR-MFGL</a>
+              <a class="tag" href="#yopov2-tracker">YOPOv2-Tracker</a>
+              <a class="tag" href="#yopo">YOPO</a>
+              <a class="tag" href="#vggt-occ">VGGT-Occ</a>
+            </div>
+          </li>
+          <li>
+            <strong>Multi-Sensor Fusion</strong>: outlier-robust and degeneration-aware state estimation that stays reliable under non-Gaussian, heavy-tailed noise in long-term autonomous navigation.
+            <div class="area-papers">
+              <a class="tag" href="#cte-mlo">CTE-MLO</a>
+              <a class="tag" href="#ct-mlo">CT-MLO</a>
+              <a class="tag" href="#pgo-liom">PGO-LIOM</a>
+              <a class="tag" href="#idf-mfl">IDF-MFL</a>
+              <a class="tag" href="#ast-nav">GPS-Denied Flight</a>
+            </div>
+          </li>
+          <li>
+            <strong>Collaborative Localization and Mapping</strong>: voxel-based registration that cuts the computation and communication bandwidth of multi-robot SLAM in GPS-denied environments while maintaining accuracy.
+            <div class="area-papers">
+              <a class="tag" href="#voxel-slam">Voxel-Based Collaborative SLAM</a>
+              <a class="tag" href="#cja-relative">Decentralized Collaborative SLAM</a>
+              <a class="tag" href="#mc-mapping">MC-Mapping</a>
+              <a class="tag" href="#c3m">C3M</a>
+              <a class="tag" href="#wbvp">WBVP</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section-header">
+        <h2>Research Robots</h2>
+        <p>
+          The platforms behind my papers.
+        </p>
+        <!-- One tile per platform. The descriptions are about the same length on purpose,
+             so that they wrap to the same number of lines in every tile. -->
+        <div class="robots">
+          <article class="robot">
+            <img src="images/robot_stereo_drone.jpg" alt="Stereo-Planner Drone" width="600" height="400">
+            <div class="robot-info">
+              <h3>Stereo-Planner Drone</h3>
+              <p>Compact quadrotor with 2.5-inch propellers, a stereo camera, and a Jetson Orin NX.</p>
+            </div>
+          </article>
+          <article class="robot">
+            <img src="images/robot_truck.jpg" alt="Autonomous Port Truck" width="600" height="400">
+            <div class="robot-info">
+              <h3>Autonomous Port Truck</h3>
+              <p>Commercially deployed prime mover in routine driverless operation at a container port.</p>
+            </div>
+          </article>
+          <article class="robot">
+            <img src="images/robot_sweeper.jpg" alt="Autonomous Sweeper" width="600" height="400">
+            <div class="robot-info">
+              <h3>Autonomous Sweeper</h3>
+              <p>Commercially deployed road sweeper in routine driverless cleaning operation on campus.</p>
+            </div>
+          </article>
+          <article class="robot">
+            <img src="images/robot_mav.jpg" alt="Multi-LiDAR MAV" width="600" height="400">
+            <div class="robot-info">
+              <h3>Multi-LiDAR MAV</h3>
+              <p>Exploration MAV with a Livox Mid-360 LiDAR, a RealSense L515, and a Jetson Orin NX.</p>
+            </div>
+          </article>
+          <article class="robot">
+            <img src="images/robot_lidar_quadrotor.jpg" alt="LiDAR-Visual MAV" width="600" height="400">
+            <div class="robot-info">
+              <h3>LiDAR-Visual MAV</h3>
+              <p>Quadrotor with a 16-beam LiDAR and stereo industrial cameras for GPS-denied flight.</p>
+            </div>
+          </article>
+          <article class="robot">
+            <img src="images/robot_ch4.jpg" alt="CH-4 Fixed-Wing UAV" width="600" height="400">
+            <div class="robot-info">
+              <h3>CH-4 Fixed-Wing UAV</h3>
+              <p>A fixed-wing UAV; I was in charge of developing its flight control and navigation system.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-header">
+        <h2>Publications</h2>
+        <p>
+          * marks corresponding authors. Everything else is on <a href="https://scholar.google.com/citations?user=_42KY6gAAAAJ&amp;hl=en">Google Scholar</a>.
+        </p>
+        <!-- Paper filter: shown and wired up by the script at the bottom, which builds the year and
+             venue buttons from each paper's data-year / data-venue. Without JavaScript all papers are listed. -->
+        <div class="paper-filter" hidden>
+          <p><button type="button" data-filter="all">All</button> &nbsp;/&nbsp; <button type="button" data-filter="featured">Featured</button></p>
+          <p data-group="year">By Year:</p>
+          <p data-group="venue">By Venue:</p>
+        </div>
+      </section>
+
+      <!-- Featured papers come first, then all the others, newest first. -->
+      <section class="papers">
+      <article id="stereo-planner" class="paper highlighted" data-year="2026" data-venue="arXiv">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/stereo_planner.webp" alt="Stereo-Planner: Learning Stereo-to-Trajectory Planning for Zero-Shot Sim-to-Real Quadrotor Navigation" width="240" height="135">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">arXiv 2026</span></div>
+          <a href="https://arxiv.org/abs/2610.15560" class="papertitle">Stereo-Planner: Learning Stereo-to-Trajectory Planning for Zero-Shot Sim-to-Real Quadrotor Navigation</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Junjie Lu</span>, <span class="author">Xun Chen</span>, <span class="author">Wei Wang</span>, <span class="author">Xinhang Xu</span>, <span class="author">Bailing Tian</span>, <span class="author">Lihua Xie</span></div>
+          <div class="paper-venue"><em>arXiv</em>, 2026</div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2610.15560">arXiv</a> / <a href="https://github.com/Stereo-Planner/Stereo-Planner">Code</a> / <a href="https://youtu.be/sgBRB45IetU">Video</a> / <a href="https://www.bilibili.com/video/BV1nAsr6UEo7">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="unilgl" class="paper highlighted" data-year="2026" data-venue="T-RO">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/unilgl.webp" alt="UniLGL: Learning Uniform Place Recognition for FOV-limited/Panoramic LiDAR Global Localization" width="240" height="135">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-RO 2026</span></div>
+          <a href="https://github.com/shenhm516/UniLGL" class="papertitle">UniLGL: Learning Uniform Place Recognition for FOV-limited/Panoramic LiDAR Global Localization</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Xun Chen</span>, <span class="author">Yulin Hui</span>, <span class="author">Zhenyu Wu</span>, <span class="author">Wei Wang</span>, <span class="author">Qiyang Lyu</span>, <span class="author">Tianchen Deng</span>, <span class="author">Danwei Wang</span></div>
+          <div class="paper-venue"><em>IEEE Transactions on Robotics (T-RO)</em>, 2026</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11429541">Paper</a> / <a href="https://arxiv.org/abs/2507.12194">arXiv</a> / <a href="https://github.com/shenhm516/UniLGL">Code</a> / <a href="https://youtu.be/p8D-sxq8ygI">Video</a> / <a href="https://www.bilibili.com/video/BV1Yw81zCEUv/">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="cte-mlo" class="paper highlighted" data-year="2025" data-venue="T-FR">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/cte_mlo.webp" alt="CTE-MLO: Continuous-Time and Efficient Multi-LiDAR Odometry With Localizability-Aware Point Cloud Sampling" width="240" height="135">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-FR 2025</span></div>
+          <a href="https://github.com/shenhm516/CTE-MLO" class="papertitle">CTE-MLO: Continuous-Time and Efficient Multi-LiDAR Odometry With Localizability-Aware Point Cloud Sampling</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Zhenyu Wu</span>, <span class="author">Yulin Hui</span>, <span class="author">Wei Wang</span>, <span class="author">Qiyang Lyu</span>, <span class="author">Tianchen Deng</span>, <span class="author">Yeqing Zhu</span>, <span class="author">Bailing Tian</span>, <span class="author">Danwei Wang</span></div>
+          <div class="paper-venue"><em>IEEE Transactions on Field Robotics (T-FR)</em>, 2025</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10900545">Paper</a> / <a href="https://arxiv.org/abs/2408.04901">arXiv</a> / <a href="https://github.com/shenhm516/CTE-MLO">Code</a> / <a href="https://www.youtube.com/watch?v=Q29PGPitHUI">Video</a> / <a href="https://www.bilibili.com/video/BV1xfZcYvEGC">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="vggt-occ" class="paper" data-year="2027" data-venue="ICLR">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/vggt_occ.jpg" alt="VGGT-Occ: Geometry-Grounded and Density-Aware Gated Fusion for 3D Occupancy Prediction" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">ICLR 2027</span></div>
+          <a href="https://arxiv.org/abs/2605.16911" class="papertitle">VGGT-Occ: Geometry-Grounded and Density-Aware Gated Fusion for 3D Occupancy Prediction</a>
+          <div class="paper-authors"><span class="author">Xun Chen</span>, <span class="author">Tianchen Deng*</span>, <span class="author">Rui Wang</span>, <span class="author">Fangjinhua Wang</span>, <span class="author">Junyi Ma</span>, <strong>Hongming Shen*</strong>, <span class="author">Hesheng Wang</span>, <span class="author">Danwei Wang</span></div>
+          <div class="paper-venue"><em>International Conference on Learning Representations (ICLR)</em>, 2027</div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2605.16911">arXiv</a></div>
+        </div>
+      </article>
+      <article id="mc-mapping" class="paper" data-year="2026" data-venue="T-IE">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/mc_mapping.jpg" alt="MC-Mapping: Magnetic-Aware Collaborative Mapping in Perceptually Degraded Environments" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-IE 2026</span></div>
+          <a href="https://ieeexplore.ieee.org/document/11400638" class="papertitle">MC-Mapping: Magnetic-Aware Collaborative Mapping in Perceptually Degraded Environments</a>
+          <div class="paper-authors"><span class="author">Zhenyu Wu</span>, <span class="author">Wei Wang</span>, <strong>Hongming Shen*</strong>, <span class="author">Qiyang Lyu</span>, <span class="author">Tianchen Deng</span>, <span class="author">Guohao Peng</span>, <span class="author">Huiqin Zhou</span>, <span class="author">Danwei Wang</span></div>
+          <div class="paper-venue"><em>IEEE Transactions on Industrial Electronics (T-IE)</em>, 2026</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11400638">Paper</a></div>
+        </div>
+      </article>
+      <article id="yopov2-tracker" class="paper" data-year="2026" data-venue="T-RO">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/yopov2_tracker.webp" alt="YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework from Perception to Action" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-RO 2026</span></div>
+          <a href="https://github.com/TJU-Aerial-Robotics/YOPO-Tracker" class="papertitle">YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework from Perception to Action</a>
+          <div class="paper-authors"><span class="author">Junjie Lu</span>, <span class="author">Yulin Hui</span>, <span class="author">Xuewei Zhang</span>, <span class="author">Wencan Feng</span>, <strong>Hongming Shen</strong>, <span class="author">Zhiyu Li</span>, <span class="author">Bailing Tian</span></div>
+          <div class="paper-venue"><em>IEEE Transactions on Robotics (T-RO)</em>, 2026</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11646866">Paper</a> / <a href="https://arxiv.org/abs/2505.06923">arXiv</a> / <a href="https://github.com/TJU-Aerial-Robotics/YOPO-Tracker">Code</a> / <a href="https://youtu.be/QBWEDoQ4xaQ">Video</a></div>
+        </div>
+      </article>
+      <article id="ir-mfgl" class="paper" data-year="2025" data-venue="RA-L">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/ir_mfgl.webp" alt="IR-MFGL: Image-Represented Magnetic Field Global Localization in Repetitive Environments" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">RA-L 2025</span></div>
+          <a href="https://ieeexplore.ieee.org/document/11062723" class="papertitle">IR-MFGL: Image-Represented Magnetic Field Global Localization in Repetitive Environments</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Shibo Yang</span>, <span class="author">Xun Chen</span>, <span class="author">Zhenyu Wu</span>, <span class="author">Qiyang Lyu</span>, <span class="author">Wei Wang</span>, <span class="author">Huiqin Zhou</span>, <span class="author">Danwei Wang</span></div>
+          <div class="paper-venue"><em>IEEE Robotics and Automation Letters (RA-L)</em>, 2025</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11062723">Paper</a> / <a href="https://www.bilibili.com/video/BV1a5RnYxE6B/">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="c3m" class="paper" data-year="2025" data-venue="ITSC">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/c3m.jpg" alt="C3M: Collaborative Magnetic-Aware Map-Merging for Intelligent Vehicles in Degraded Environments" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">ITSC 2025</span></div>
+          <a href="https://ieeexplore.ieee.org/document/11423794" class="papertitle">C3M: Collaborative Magnetic-Aware Map-Merging for Intelligent Vehicles in Degraded Environments</a>
+          <div class="paper-authors"><span class="author">Zhenyu Wu</span>, <span class="author">Wei Wang</span>, <strong>Hongming Shen*</strong>, <span class="author">Qiyang Lyu</span>, <span class="author">Mingxing Wen</span>, <span class="author">Guohao Peng</span>, <span class="author">Danwei Wang</span></div>
+          <div class="paper-venue"><em>IEEE International Conference on Intelligent Transportation Systems (ITSC)</em>, 2025</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11423794">Paper</a></div>
+        </div>
+      </article>
+      <article id="std-clm" class="paper" data-year="2025" data-venue="T-IM">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/std_clm.webp" alt="LiDAR-Based Decentralized Collaborative Localization and Mapping for Multi-AAV With Stable Triangle Descriptor" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-IM 2025</span></div>
+          <a href="https://ieeexplore.ieee.org/document/10949199" class="papertitle">LiDAR-Based Decentralized Collaborative Localization and Mapping for Multi-AAV With Stable Triangle Descriptor</a>
+          <div class="paper-authors"><span class="author">Guangju Chang</span>, <strong>Hongming Shen</strong>, <span class="author">Yulin Hui</span>, <span class="author">Xuewei Zhang</span>, <span class="author">Junjie Lu</span>, <span class="author">Hanchen Lu</span>, <span class="author">Bailing Tian</span></div>
+          <div class="paper-venue"><em>IEEE Transactions on Instrumentation and Measurement (T-IM)</em>, 2025</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10949199">Paper</a></div>
+        </div>
+      </article>
+      <article id="wbvp" class="paper" data-year="2024" data-venue="T-IE">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/wbvp.webp" alt="A Distributed Algorithm for Multi-Robot Task Allocation via Weighted Buffered Voronoi Partition" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-IE 2024</span></div>
+          <a href="https://ieeexplore.ieee.org/document/10538181" class="papertitle">A Distributed Algorithm for Multi-Robot Task Allocation via Weighted Buffered Voronoi Partition</a>
+          <div class="paper-authors"><span class="author">Hao Cheng</span>, <span class="author">Bailing Tian</span>, <span class="author">Xuewei Zhang</span>, <strong>Hongming Shen*</strong></div>
+          <div class="paper-venue"><em>IEEE Transactions on Industrial Electronics (T-IE)</em>, 2024</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10538181">Paper</a> / <a href="https://www.bilibili.com/video/BV14c411A7dE">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="ct-mlo" class="paper" data-year="2024" data-venue="ICARCV">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/ct_mlo.webp" alt="CT-MLO: Voxel-Based Multi-LiDAR Odometry Using Continuous-Time Kalman Filter" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">ICARCV 2024</span></div>
+          <a href="https://ieeexplore.ieee.org/document/10821698" class="papertitle">CT-MLO: Voxel-Based Multi-LiDAR Odometry Using Continuous-Time Kalman Filter</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Zhenyu Wu</span>, <span class="author">Wei Wang</span>, <span class="author">Qiyang Lyu</span>, <span class="author">Huiqin Zhou</span>, <span class="author">Yeqing Zhu</span></div>
+          <div class="paper-venue"><em>International Conference on Control, Automation, Robotics and Vision (ICARCV)</em>, 2024 &nbsp; <strong class="award">(Best Paper Award)</strong></div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10821698">Paper</a></div>
+        </div>
+      </article>
+      <article id="idf-mfl" class="paper" data-year="2024" data-venue="IROS">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/idf_mfl.webp" alt="IDF-MFL: Infrastructure-free and Drift-free Magnetic Field Localization for Mobile Robot" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">IROS 2024</span></div>
+          <a href="https://ieeexplore.ieee.org/document/10802339" class="papertitle">IDF-MFL: Infrastructure-free and Drift-free Magnetic Field Localization for Mobile Robot</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Zhenyu Wu</span>, <span class="author">Wei Wang</span>, <span class="author">Qiyang Lyu</span>, <span class="author">Huiqin Zhou</span>, <span class="author">Danwei Wang</span></div>
+          <div class="paper-venue"><em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2024</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10802339">Paper</a> / <a href="https://arxiv.org/abs/2411.06182">arXiv</a> / <a href="https://youtu.be/pTRD7SZRuA8">Video</a> / <a href="https://www.bilibili.com/video/BV1ZmYjeDEtg/">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="yopo" class="paper" data-year="2024" data-venue="RA-L">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/yopo.webp" alt="You Only Plan Once: A Learning-Based One-Stage Planner With Guidance Learning" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">RA-L 2024</span></div>
+          <a href="https://github.com/TJU-Aerial-Robotics/YOPO" class="papertitle">You Only Plan Once: A Learning-Based One-Stage Planner With Guidance Learning</a>
+          <div class="paper-authors"><span class="author">Junjie Lu</span>, <span class="author">Xuewei Zhang</span>, <strong>Hongming Shen</strong>, <span class="author">Liwen Xu</span>, <span class="author">Bailing Tian</span></div>
+          <div class="paper-venue"><em>IEEE Robotics and Automation Letters (RA-L)</em>, 2024</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10528860">Paper</a> / <a href="https://github.com/TJU-Aerial-Robotics/YOPO">Code</a> / <a href="https://youtu.be/m7u1MYIuIn4">Video</a> / <a href="https://www.bilibili.com/video/BV15M4m1d7j5">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="pgo-liom" class="paper" data-year="2022" data-venue="T-IE">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/pgo_liom.webp" alt="PGO-LIOM: Tightly Coupled LiDAR-Inertial Odometry and Mapping via Parallel and Gradient-Free Optimization" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-IE 2022</span></div>
+          <a href="https://ieeexplore.ieee.org/document/9994756" class="papertitle">PGO-LIOM: Tightly Coupled LiDAR-Inertial Odometry and Mapping via Parallel and Gradient-Free Optimization</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Qun Zong</span>, <span class="author">Bailing Tian</span>, <span class="author">Xuewei Zhang</span>, <span class="author">Hanchen Lu</span></div>
+          <div class="paper-venue"><em>IEEE Transactions on Industrial Electronics (T-IE)</em>, 2022</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/9994756">Paper</a> / <a href="https://www.youtube.com/watch?v=bzPdn9Ax6gg">Video</a></div>
+        </div>
+      </article>
+      <article id="voxel-slam" class="paper" data-year="2022" data-venue="T-IE">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/voxel_slam.webp" alt="Voxel-Based Localization and Mapping for Multirobot System in GPS-Denied Environments" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">T-IE 2022</span></div>
+          <a href="https://ieeexplore.ieee.org/document/9724114" class="papertitle">Voxel-Based Localization and Mapping for Multirobot System in GPS-Denied Environments</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Qun Zong</span>, <span class="author">Bailing Tian</span>, <span class="author">Hanchen Lu</span></div>
+          <div class="paper-venue"><em>IEEE Transactions on Industrial Electronics (T-IE)</em>, 2022</div>
+          <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/9724114">Paper</a> / <a href="https://www.youtube.com/watch?v=YWac_QjG28s">Video</a> / <a href="https://www.bilibili.com/video/BV1m64y1t7fh/">Bilibili</a></div>
+        </div>
+      </article>
+      <article id="cja-relative" class="paper" data-year="2022" data-venue="CJA">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/cja_relative.webp" alt="A Distributed Approach for Lidar-Based Relative State Estimation of Multi-UAV in GPS-Denied Environments" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">CJA 2022</span></div>
+          <a href="https://doi.org/10.1016/j.cja.2021.04.021" class="papertitle">A Distributed Approach for Lidar-Based Relative State Estimation of Multi-UAV in GPS-Denied Environments</a>
+          <div class="paper-authors"><strong>Hongming Shen</strong>, <span class="author">Qun Zong</span>, <span class="author">Hanchen Lu</span>, <span class="author">Xuewei Zhang</span>, <span class="author">Bailing Tian</span>, <span class="author">Lei He</span></div>
+          <div class="paper-venue"><em>Chinese Journal of Aeronautics (CJA)</em>, 2022</div>
+          <div class="paper-links"><a href="https://doi.org/10.1016/j.cja.2021.04.021">Paper</a></div>
+        </div>
+      </article>
+      <article id="ast-nav" class="paper" data-year="2022" data-venue="AST">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/ast_nav.webp" alt="Flight in GPS-Denied Environment: Autonomous Navigation System for Micro-Aerial Vehicle" width="240" height="135" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-tags"><span class="tag">AST 2022</span></div>
+          <a href="https://doi.org/10.1016/j.ast.2022.107521" class="papertitle">Flight in GPS-Denied Environment: Autonomous Navigation System for Micro-Aerial Vehicle</a>
+          <div class="paper-authors"><span class="author">Hanchen Lu</span>, <strong>Hongming Shen*</strong>, <span class="author">Bailing Tian</span>, <span class="author">Xuewei Zhang</span>, <span class="author">Zhenzhou Yang</span>, <span class="author">Qun Zong</span></div>
+          <div class="paper-venue"><em>Aerospace Science and Technology (AST)</em>, 2022</div>
+          <div class="paper-links"><a href="https://doi.org/10.1016/j.ast.2022.107521">Paper</a> / <a href="https://www.bilibili.com/video/BV1ua4y1W72j/">Bilibili</a></div>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Academic Service</h2>
+        <ul class="section-list">
+          <li><strong>Young Editorial Board Member</strong>: International Journal of Micro Air Vehicles (IJMAV)</li>
+          <li><strong>Co-Chair</strong>: Intelligent Perception and Decision for Autonomous Systems (IPDAS), ICARCV</li>
+          <li><strong>Shepherd</strong>: Robotics: Science and Systems (RSS)</li>
+          <li><strong>Reviewer</strong>: T-RO, T-FR, T-IE, TCAS-I, JFR, RA-L, IROS, ICRA</li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          This website is based on <a href="https://jonbarron.info/">Jon Barron</a>'s <a href="https://github.com/jonbarron/jonbarron.github.io">source code</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      // Paper filter. A button's data-filter is "featured" (papers with the
+      // "highlighted" class), "all", or "key=value" matched against a paper's
+      // data-key attribute, e.g. "year=2026" or "venue=T-RO".
+      (function() {
+        var bar = document.querySelector('.paper-filter');
+        var papers = Array.prototype.slice.call(document.querySelectorAll('.paper'));
+        function matches(paper, filter) {
+          if (filter === 'all') return true;
+          if (filter === 'featured') return paper.classList.contains('highlighted');
+          var pair = filter.split('=');
+          return paper.dataset[pair[0]] === pair[1];
+        }
+        function count(filter) {
+          return papers.filter(function(paper) { return matches(paper, filter); }).length;
+        }
+        function show(filter) {
+          papers.forEach(function(paper) { paper.hidden = !matches(paper, filter); });
+          bar.querySelectorAll('button').forEach(function(button) {
+            var active = button.dataset.filter === filter;
+            button.classList.toggle('active', active);
+            button.setAttribute('aria-pressed', active);
+          });
+        }
+        // One button per distinct year (newest first) and venue. Venues follow
+        // venueOrder; any venue not listed there comes after them.
+        var venueOrder = ['arXiv', 'T-RO', 'T-FR', 'T-IE', 'T-IM', 'RA-L', 'AST', 'CJA', 'ICLR', 'IROS', 'ITSC', 'ICARCV'];
+        function venueRank(venue) {
+          var i = venueOrder.indexOf(venue);
+          return i < 0 ? venueOrder.length : i;
+        }
+        bar.querySelectorAll('[data-group]').forEach(function(group) {
+          var key = group.dataset.group;
+          var values = [];
+          papers.forEach(function(paper) {
+            if (values.indexOf(paper.dataset[key]) < 0) values.push(paper.dataset[key]);
+          });
+          if (key === 'year') {
+            values.sort(function(a, b) { return b - a; });
+          }
+          if (key === 'venue') {
+            values.sort(function(a, b) { return venueRank(a) - venueRank(b); });
+          }
+          values.forEach(function(value, i) {
+            var button = document.createElement('button');
+            button.type = 'button';
+            button.dataset.filter = key + '=' + value;
+            button.textContent = value;
+            group.append(i ? '\u00a0/\u00a0 ' : ' ', button);
+          });
+        });
+        bar.querySelectorAll('button').forEach(function(button) {
+          button.textContent += ' (' + count(button.dataset.filter) + ')';
+          button.addEventListener('click', function() { show(button.dataset.filter); });
+        });
+        bar.hidden = false;
+        show('all');
+
+        // Links to a paper (the tags under each research area, or a URL ending
+        // in #paper-id): if the filter is hiding that paper, show all papers
+        // first so that the browser has something to jump to.
+        function reveal(id) {
+          var paper = id && document.getElementById(id);
+          if (paper && paper.hidden) show('all');
+        }
+        document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+          link.addEventListener('click', function() { reveal(link.getAttribute('href').slice(1)); });
+        });
+      })();
+    </script>
+  </body>
+</html>

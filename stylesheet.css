@@ -1,0 +1,574 @@
+/* ==========================================================================
+   Site-Wide Fonts & Design Policy
+   --------------------------------------------------------------------------
+   Based on Jon Barron's website (https://github.com/jonbarron/jonbarron.github.io).
+
+   Fonts:
+     --font-sans  Lato (400/700 normal & italic, v25 woff2)
+     --font-mono  Source Code Pro (400–700 variable, v32 woff2)
+
+   Colors:
+     --bg            #ffffff  Page background.
+     --bg-code       #f7f7f5  Venue tags.
+     --border        #e4e4e0  Hairline dividers & borders.
+     --text          #000000  All primary content (prose, headings, authors,
+                              venues).
+     --text-muted    #555555  Chrome ONLY: link separators (/), footer.
+     --accent        #1772d0  Clickable links ONLY.
+     --accent-hover  #f09228  Hover/focus state for links.
+     --highlight-bg  #ffffd0  "Featured" badge on paper cards.
+     (Homepage-only accents: award badges #d40000 / #c64848, Miscellanea boxes.)
+
+   Typography:
+     32px title, 22px h2, 14px body (normal ~1.2 leading), 13px footer.
+   ========================================================================== */
+
+/* Lato — latin-ext italic 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin italic 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Lato — latin-ext italic 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_FQftx9897sxZ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin italic 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Lato — latin-ext normal 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin normal 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Lato — latin-ext normal 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin normal 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Source Code Pro — greek 400–700 (variable) */
+@font-face {
+  font-family: 'Source Code Pro';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/sourcecodepro/v32/HI_SiYsKILxRpg3hIP6sJ7fM7PqlPuvWnsUnxlC9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* Source Code Pro — latin-ext 400–700 (variable) */
+@font-face {
+  font-family: 'Source Code Pro';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/sourcecodepro/v32/HI_SiYsKILxRpg3hIP6sJ7fM7PqlM-vWnsUnxlC9.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Source Code Pro — latin 400–700 (variable) */
+@font-face {
+  font-family: 'Source Code Pro';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/sourcecodepro/v32/HI_SiYsKILxRpg3hIP6sJ7fM7PqlPevWnsUnxg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --bg: #ffffff;
+  --bg-code: #f7f7f5;
+  --border: #e4e4e0;
+  --text: #000000;
+  --text-muted: #555555;
+  --accent: #1772d0;
+  --accent-hover: #f09228;
+  --highlight-bg: #ffffd0;
+  --font-sans: 'Lato', Helvetica, Arial, sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
+h2 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.page {
+  width: 100%;
+  max-width: 816px;
+  margin: 0 auto;
+  padding: 8px;
+}
+
+/* The bio: text on the left; on the right the portrait, with the email under
+   it. On phones (media query at the end) it is a single column: portrait,
+   text, email. */
+.bio {
+  display: grid;
+  grid-template-columns: 63% 37%;
+  grid-template-areas:
+    "text photo"
+    "text email";
+  align-items: center;
+}
+
+.bio-text {
+  grid-area: text;
+  padding: 20px 20px 0;
+}
+
+.bio-photo {
+  grid-area: photo;
+  align-self: end;
+  padding: 20px 20px 0;
+}
+
+.bio-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.name {
+  padding-top: 20px;
+  margin: 0;
+  font-weight: 400;
+  font-size: 32px;
+  text-align: center;
+}
+
+.bio-links {
+  margin-bottom: 8px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.bio-email {
+  grid-area: email;
+  align-self: start;
+  margin: 10px 0 0;
+  text-align: center;
+}
+
+.section-header {
+  padding: 16px;
+}
+
+/* Running prose is justified: the bio, each section's introduction and the
+   bulleted lists. The cards (papers, platform tiles) stay left-aligned, since
+   justifying their short lines would open wide gaps between words. */
+.bio-text p:not(.bio-links),
+.section-header > p,
+.section-list li {
+  text-align: justify;
+}
+
+/* A section that follows the paper list needs some air above its heading. */
+.papers + .section-header {
+  margin-top: 12px;
+}
+
+.papers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 10px 16px 0;
+}
+
+.misc-row {
+  display: grid;
+  grid-template-columns: 192px minmax(0, 1fr);
+  align-items: center;
+}
+
+/* Each paper is a card: a 16:9 thumbnail (.paper-media) to the left of the
+   text. A card without a .paper-media block is laid out as text only. */
+.paper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+/* A paper reached through a link to its id (the tags under each research
+   area) is highlighted, and stops a little below the top of the window. */
+.paper:target {
+  background: var(--highlight-bg);
+  scroll-margin-top: 12px;
+}
+
+/* Papers hidden by the filter (the flex display above would otherwise win). */
+.paper[hidden] {
+  display: none;
+}
+
+/* Small pills above the title: the venue tag, plus a "Featured" badge that
+   appears automatically on papers with the "highlighted" class. */
+.paper-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.tag,
+.paper.highlighted .paper-tags::before {
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-code);
+  font-size: 12px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.paper.highlighted .paper-tags::before {
+  content: "\2605\00a0 Featured";
+  border-color: #e2e29c;
+  background: var(--highlight-bg);
+  font-weight: 700;
+}
+
+.paper-filter {
+  margin-top: 14px;
+  color: var(--text-muted);
+}
+
+.paper-filter p {
+  margin: 4px 0 0;
+}
+
+.paper-filter button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.paper-filter button:focus-visible,
+.paper-filter button:hover {
+  color: var(--accent-hover);
+}
+
+.paper-filter button.active {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.paper-media,
+.misc-badge {
+  padding: 16px;
+}
+
+.misc-badge {
+  text-align: center;
+}
+
+.paper-info,
+.misc-links {
+  padding: 8px;
+}
+
+.paper-info {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Text-only cards need more room around the text than cards with a thumbnail. */
+.paper-info:only-child {
+  padding: 12px 16px;
+}
+
+.papertitle {
+  font-size: inherit;
+  font-weight: 700;
+}
+
+.paper-links {
+  color: var(--text-muted);
+}
+
+.paper-authors {
+  text-wrap: balance;
+}
+
+.paper-authors a,
+.paper-authors strong,
+.paper-authors .author {
+  white-space: nowrap;
+}
+
+.award {
+  color: #d40000;
+}
+
+.award-highlight {
+  color: #c64848;
+}
+
+.one {
+  width: 240px;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.one img,
+.one video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Research Robots: a grid of platform tiles. */
+.robots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.robot {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.robot img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.robot-info {
+  padding: 10px 12px 12px;
+}
+
+.robot h3 {
+  margin: 0 0 2px;
+  font-size: inherit;
+  font-weight: 700;
+}
+
+.robot p {
+  margin: 0;
+}
+
+/* Bulleted lists inside a section: research areas, academic service. */
+.section-list {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.section-list li + li {
+  margin-top: 6px;
+}
+
+/* The row of paper tags under a research area. */
+.area-papers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 10px;
+}
+
+.section-list li:last-child .area-papers {
+  margin-bottom: 0;
+}
+
+.colored-box {
+  color: var(--text);
+  padding: 20px;
+  display: inline-block;
+  border-radius: 10px;
+}
+
+.site-footer {
+  text-align: right;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 18px;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 0;
+  }
+
+  .bio {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "photo"
+      "text"
+      "email";
+  }
+
+  .bio-text {
+    padding: 8px 16px 0;
+  }
+
+  .bio-photo {
+    padding: 20px 16px 0;
+  }
+
+  .bio-links {
+    margin-bottom: 6px;
+  }
+
+  .bio-email {
+    margin: 0 16px 8px;
+  }
+
+  .bio-photo img {
+    width: 148px;
+    margin: 0 auto;
+  }
+
+  .name {
+    padding-top: 8px;
+    font-size: 28px;
+  }
+
+  .papers {
+    margin: 10px 8px 0;
+  }
+
+  .robots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .misc-row {
+    grid-template-columns: 124px minmax(0, 1fr);
+  }
+
+  .paper-media,
+  .misc-badge {
+    padding: 12px 8px 12px 12px;
+  }
+
+  .paper-info,
+  .misc-links {
+    padding: 10px 12px 10px 6px;
+  }
+
+  /* Stack each paper card: full-width thumbnail on top, text below. */
+  .paper {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .paper-media {
+    padding: 12px 12px 0;
+  }
+
+  .paper-info,
+  .paper-info:only-child {
+    padding: 10px 12px 12px;
+  }
+
+  .one {
+    width: 100%;
+  }
+
+  .colored-box {
+    padding: 12px 8px;
+    width: 104px;
+  }
+
+  .colored-box h2 {
+    font-size: 15px;
+  }
+
+  .site-footer {
+    padding: 0 16px;
+  }
+}
